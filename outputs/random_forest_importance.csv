@@ -1,0 +1,41 @@
+,importance
+Contract_Month-to-month,0.1391
+tenure,0.1295
+TotalCharges,0.1078
+MonthlyCharges,0.083
+Contract_Two year,0.0585
+OnlineSecurity_No,0.0547
+TechSupport_No,0.0499
+InternetService_Fiber optic,0.0443
+PaymentMethod_Electronic check,0.0374
+Contract_One year,0.0199
+InternetService_DSL,0.018
+OnlineBackup_No,0.0178
+PaperlessBilling_Yes,0.0159
+gender_Male,0.014
+OnlineSecurity_Yes,0.0131
+DeviceProtection_No,0.0126
+TechSupport_Yes,0.0118
+Partner_Yes,0.011
+Dependents_Yes,0.0101
+OnlineBackup_Yes,0.0097
+MultipleLines_No,0.0087
+OnlineSecurity_No internet service,0.0087
+StreamingMovies_Yes,0.0084
+PaymentMethod_Bank transfer (automatic),0.0083
+StreamingTV_Yes,0.0082
+TechSupport_No internet service,0.0081
+MultipleLines_Yes,0.008
+PaymentMethod_Credit card (automatic),0.0079
+StreamingMovies_No,0.0079
+OnlineBackup_No internet service,0.0077
+InternetService_No,0.0076
+StreamingTV_No,0.0073
+SeniorCitizen_Yes,0.007
+StreamingTV_No internet service,0.0069
+StreamingMovies_No internet service,0.0067
+DeviceProtection_Yes,0.0065
+PaymentMethod_Mailed check,0.0065
+DeviceProtection_No internet service,0.005
+MultipleLines_No phone service,0.0034
+PhoneService_Yes,0.0031

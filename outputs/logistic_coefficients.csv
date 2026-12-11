@@ -1,0 +1,41 @@
+,coefficient
+tenure,-1.14
+Contract_Two year,-0.782
+InternetService_DSL,-0.525
+MonthlyCharges,-0.326
+Dependents_Yes,-0.229
+InternetService_No,-0.229
+DeviceProtection_No internet service,-0.229
+OnlineSecurity_No internet service,-0.229
+TechSupport_No internet service,-0.229
+StreamingTV_No internet service,-0.229
+StreamingMovies_No internet service,-0.229
+OnlineBackup_No internet service,-0.229
+MultipleLines_No,-0.225
+OnlineSecurity_Yes,-0.192
+StreamingMovies_No,-0.181
+PaymentMethod_Bank transfer (automatic),-0.174
+PaymentMethod_Credit card (automatic),-0.173
+StreamingTV_No,-0.168
+PhoneService_Yes,-0.16
+TechSupport_Yes,-0.158
+PaymentMethod_Mailed check,-0.121
+Contract_One year,-0.092
+MultipleLines_No phone service,-0.08
+OnlineBackup_Yes,-0.06
+DeviceProtection_No,-0.007
+DeviceProtection_Yes,-0.003
+Partner_Yes,0.017
+gender_Male,0.029
+OnlineBackup_No,0.049
+MultipleLines_Yes,0.065
+TechSupport_No,0.147
+SeniorCitizen_Yes,0.15
+StreamingTV_Yes,0.157
+StreamingMovies_Yes,0.17
+OnlineSecurity_No,0.181
+PaymentMethod_Electronic check,0.228
+PaperlessBilling_Yes,0.335
+TotalCharges,0.474
+InternetService_Fiber optic,0.514
+Contract_Month-to-month,0.635

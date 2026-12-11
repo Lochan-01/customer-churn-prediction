@@ -1,0 +1,20 @@
+Customers: 7,043
+Churned: 1,869  ->  churn rate 26.5%
+Monthly revenue lost to churn: $139,131 of $456,117 (30.5%)
+Avg monthly charge - churned: $74.44, stayed: $61.27
+Avg tenure - churned: 18.0 months, stayed: 37.6 months
+
+Churn by group (chi-square test of independence):
+         feature   p_value significant (p<0.05) highest_churn_group  highest_rate_%      lowest_churn_group  lowest_rate_%
+        Contract 5.86e-258                  Yes      Month-to-month            42.7                Two year            2.8
+  OnlineSecurity 2.66e-185                  Yes                  No            41.8     No internet service            7.4
+    tenure_group 2.94e-185                  Yes         0-12 months            47.4            49-72 months            9.5
+     TechSupport 1.44e-180                  Yes                  No            41.6     No internet service            7.4
+ InternetService 9.57e-160                  Yes         Fiber optic            41.9                      No            7.4
+   PaymentMethod 3.68e-140                  Yes    Electronic check            45.3 Credit card (automatic)           15.2
+PaperlessBilling  4.07e-58                  Yes                 Yes            33.6                      No           16.3
+      Dependents  4.92e-43                  Yes                  No            31.3                     Yes           15.5
+   SeniorCitizen  1.51e-36                  Yes                 Yes            41.7                      No           23.6
+         Partner  2.14e-36                  Yes                  No            33.0                     Yes           19.7
+    PhoneService  3.39e-01                   No                 Yes            26.7                      No           24.9
+          gender  4.87e-01                   No              Female            26.9                    Male           26.2
